@@ -27,7 +27,6 @@ results/
 logs/
 *.png
 *.jpg
-*.pdf
 *.gif
 *.pkl
 *.h5
